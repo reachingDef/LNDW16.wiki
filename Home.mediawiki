@@ -1,8 +1,13 @@
 Links:
 
 - https://github.com/pfalcon/esp-open-sdk
+
 - https://github.com/esp8266/esp8266-wiki/wiki/Toolchain
+
 - https://www.mikrocontroller.net/articles/ESP8266
+
 - http://nodemcu.com/index_en.html
+
 - https://github.com/nodemcu/nodemcu-firmware
+
 - http://neilkolban.com/tech/esp8266/
